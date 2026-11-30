@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('assistant_attendances', function (Blueprint $table) {
             $table->id();
             // Relasi ini otomatis membawa data: nama_asisten, npm, mata_kuliah, kelas, ruangan, nama_dosen
-            $table->foreignId('assitant_schedule_id')->constrained('assistant_schedules')->cascadeOnDelete();
+            $table->foreignId('assistant_schedule_id')->constrained('assistant_schedules')->cascadeOnDelete();
             
             $table->date('attendance_date'); // Hari & Tanggal (Hari di-generate otomatis dari tanggal ini)
             $table->time('start_time');
