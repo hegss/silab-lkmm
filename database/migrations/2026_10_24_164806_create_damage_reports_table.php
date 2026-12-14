@@ -25,7 +25,7 @@ return new class extends Migration
             $table->string('photo_path')->nullable(); // bukti foto kerusakan
             $table->enum('status', ['pending', 'in_progress', 'resolved', 'unrepairable'])->default('pending');
             $table->text('resolution_notes')->nullable(); // catatan perbaikan
-            $table->timestamp('resolved_at'); // waktu selesai diperbaiki
+            $table->timestamp('resolved_at')->nullable(); // waktu selesai diperbaiki
             $table->timestamps();
         });
     }

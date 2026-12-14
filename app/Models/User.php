@@ -68,4 +68,14 @@ class User extends Authenticatable
     {
         return $this->role === 'asisten';
     }
+
+    public function isLecturer()
+    {
+        return $this->role === 'dosen';
+    }
+
+    public function isStudent()
+    {
+        return $this->role === 'mahasiswa';
+    }
 }

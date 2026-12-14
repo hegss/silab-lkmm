@@ -22,31 +22,31 @@ class DatabaseSeeder extends Seeder
 
         // 1. Buat Akun Default (Password semua: password)
         // laboran
-        // User::factory()->create([
-        //     'name' => 'Test Kepala Lab',
-        //     'identity_number' => 'ADM001',
-        //     'email' => 'admin@lab.test',
-        //     'role' => 'admin',
-        //     'password' => Hash::make('password'),
-        // ]);
+        User::factory()->create([
+            'name' => 'Test Kepala Lab',
+            'identity_number' => 'ADM001',
+            'email' => 'admin@lab.test',
+            'role' => 'admin',
+            'password' => Hash::make('password'),
+        ]);
 
         // aslab
-        // User::factory()->create([
-        //     'name' => 'Test Aslab',
-        //     'identity_number' => '202333500804',
-        //     'email' => 'aslab@lab.test',
-        //     'role' => 'asisten',
-        //     'password' => Hash::make('password'),
-        // ]);
+        User::factory()->create([
+            'name' => 'Test Aslab',
+            'identity_number' => '202333500804',
+            'email' => 'aslab@lab.test',
+            'role' => 'asisten',
+            'password' => Hash::make('password'),
+        ]);
 
         // Mahasiswa Uji Coba
-        // User::factory()->create([
-        //     'name' => 'Test Mahasiswa',
-        //     'identity_number' => '202333500000',
-        //     'email' => 'mahasiswa@lab.test',
-        //     'role' => 'mahasiswa',
-        //     'password' => Hash::make('password'),
-        // ]);
+        User::factory()->create([
+            'name' => 'Test Mahasiswa',
+            'identity_number' => '202333500000',
+            'email' => 'mahasiswa@lab.test',
+            'role' => 'mahasiswa',
+            'password' => Hash::make('password'),
+        ]);
 
         // 2. Buat 2 Ruangan Lab Contoh
         $lab1 = Lab::create([
