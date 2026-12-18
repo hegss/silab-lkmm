@@ -46,11 +46,6 @@
 
             <!-- Konten Utama Kiri -->
             <div class="relative z-10 max-w-md space-y-6 my-auto">
-                <div
-                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-medium text-blue-50 backdrop-blur-xs">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                    <span>Sistem Manajemen Laboratorium Komputer</span>
-                </div>
 
                 <h1 class="text-3xl xl:text-4xl font-bold leading-tight tracking-tight">
                     Kelola Inventaris, Denah PC & Jadwal Lab dalam Satu Tempat.

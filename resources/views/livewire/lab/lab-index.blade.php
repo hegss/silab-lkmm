@@ -145,6 +145,7 @@
                         class="bg-slate-50/80 border-b border-slate-200/70 text-slate-500 uppercase text-[11px] font-semibold tracking-wider">
                         <th class="py-3.5 px-4 w-12">No</th>
                         <th class="py-3.5 px-4">Kode</th>
+                        <th class="py-3.5 px-4">Lokasi Kampus</th>
                         <th class="py-3.5 px-4">Nama Ruangan Lab</th>
                         <th class="py-3.5 px-4">Lokasi</th>
                         <th class="py-3.5 px-4">Kapasitas</th>
@@ -176,6 +177,12 @@
                                 <span
                                     class="inline-flex px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-mono font-semibold text-[11px]">
                                     {{ $lab->code }}
+                                </span>
+                            </td>
+                            <td class="py-3.5 px-4">
+                                <span
+                                    class="inline-flex px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-mono font-semibold text-[11px]">
+                                    {{ $lab->campus_loc }}
                                 </span>
                             </td>
                             <td class="py-3.5 px-4">

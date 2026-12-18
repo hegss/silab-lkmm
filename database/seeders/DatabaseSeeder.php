@@ -32,7 +32,7 @@ class DatabaseSeeder extends Seeder
 
         // aslab
         User::factory()->create([
-            'name' => 'Test Aslab',
+            'name' => 'Gias',
             'identity_number' => '202333500804',
             'email' => 'aslab@lab.test',
             'role' => 'asisten',
@@ -48,23 +48,95 @@ class DatabaseSeeder extends Seeder
             'password' => Hash::make('password'),
         ]);
 
-        // 2. Buat 2 Ruangan Lab Contoh
+        // 2. Buat Ruangan Lab
         $lab1 = Lab::create([
-            'code' => 'LAB-01',
-            'name' => 'Lab Teknik Informatika',
+            'code' => 'LKMM-1',
+            'campus_loc' => 'Kampus A',
+            'name' => 'LKMM 1',
             'room_location' => 'Kampus A, Gedung Wisma, Lantai 2',
             'capacity' => 40,
             'status' => 'active',
-            'description' => 'Lab dalam kondisi baik, bisa gunakan'
+            'description' => 'Lab dalam kondisi baik, bisa gunakan',
         ]);
 
         $lab2 = Lab::create([
-            'code' => 'LAB-02',
-            'name' => 'Lab Sistem Informasi',
-            'room_location' => 'Kampus B, Gedung 4, Lantai 1',
+            'code' => 'LKMM-2',
+            'campus_loc' => 'Kampus A',
+            'name' => 'LKMM 2',
+            'room_location' => 'Kampus A, Gedung Wisma, Lantai 2',
             'capacity' => 40,
             'status' => 'active',
-            'description' => 'Lab dalam kondisi baik, bisa gunakan'
+            'description' => 'Lab dalam kondisi baik, bisa gunakan',
+        ]);
+
+        $lab3 = Lab::create([
+            'code' => 'LKMM-3',
+            'campus_loc' => 'Kampus A',
+            'name' => 'LKMM 3',
+            'room_location' => 'Kampus A, Gedung A, Lantai 4',
+            'capacity' => 40,
+            'status' => 'active',
+            'description' => 'Lab dalam kondisi baik, bisa gunakan',
+        ]);
+
+        $lab4 = Lab::create([
+            'code' => 'LKMM-4',
+            'campus_loc' => 'Kampus A',
+            'name' => 'LKMM 4',
+            'room_location' => 'Kampus A, Gedung Wisma, Lantai 1',
+            'capacity' => 40,
+            'status' => 'active',
+            'description' => 'Lab dalam kondisi baik, bisa gunakan',
+        ]);
+
+        $lab5 = Lab::create([
+            'code' => 'LKMM-5',
+            'campus_loc' => 'Kampus A',
+            'name' => 'LKMM 5',
+            'room_location' => 'Kampus A, Gedung Wisma, Lantai 2',
+            'capacity' => 40,
+            'status' => 'active',
+            'description' => 'Lab dalam kondisi baik, bisa gunakan',
+        ]);
+
+        $lab6 = Lab::create([
+            'code' => 'LKMM-6',
+            'campus_loc' => 'Kampus A',
+            'name' => 'LKMM 6',
+            'room_location' => 'Kampus A, Gedung Wisma, Lantai 1',
+            'capacity' => 40,
+            'status' => 'active',
+            'description' => 'Lab dalam kondisi baik, bisa gunakan',
+        ]);
+
+        $lab7 = Lab::create([
+            'code' => 'LKMM-7',
+            'campus_loc' => 'Kampus B',
+            'name' => 'LKMM 7',
+            'room_location' => 'Kampus B, Gedung 4, R 4.1.5',
+            'capacity' => 40,
+            'status' => 'active',
+            'description' => 'Lab dalam kondisi baik, bisa gunakan',
+        ]);
+
+        $lab8 = Lab::create([
+            'code' => 'LKMM-8',
+            'campus_loc' => 'Kampus B',
+            'name' => 'LKMM 8',
+            'room_location' => 'Kampus B, Gedung 7, R 7.5.2',
+            'capacity' => 40,
+            'status' => 'active',
+            'description' => 'Lab dalam kondisi baik, bisa gunakan',
+        ]);
+
+        $lab9 = Lab::create([
+            'code' => 'LKMM-9',
+            'campus_loc' => 'Kampus B',
+            'name' => 'LKMM 9',
+            'room_location' => 'Kampus B, Gedung 7, R 7.5.6',
+            'capacity' => 40,
+            'status' => 'active',
+            'description' => 'Lab dalam kondisi baik, bisa gunakan',
         ]);
 
         // 3. Generate otomatis 10 PC untuk Lab 1 agar nanti Denah Visual langsung terlihat
@@ -72,12 +144,12 @@ class DatabaseSeeder extends Seeder
             Computer::create([
                 'lab_id' => $lab1->id,
                 'seat_number' => $i,
-                'pc_code' => 'LAB01-PC' . str_pad($i, 2, '0', STR_PAD_LEFT), // Contoh: LAB01-PC01, LAB01-PC02, ...
+                'pc_code' => 'LKMM-1-PC'.str_pad($i, 2, '0', STR_PAD_LEFT), // Contoh: LKMM-1-PC01, LKMM-1-PC02, ...
                 'processor' => 'Intel Core i5-12400',
                 'ram' => '16GB DDR4',
                 'storage' => '512GB NVMe SSD',
                 'os' => 'Windows 11 Pro',
-                'status' => $i === 4 ? 'broken' : 'normal' // PC nomor 4 kita set rusak buat bahan tes
+                'status' => $i === 4 ? 'broken' : 'normal', // PC nomor 4 kita set rusak buat bahan tes
             ]);
         }
     }

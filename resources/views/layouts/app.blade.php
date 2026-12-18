@@ -20,7 +20,7 @@
 <body class="font-sans antialiased bg-[#f4f6f9] text-slate-800">
     @php
         $user = auth()->user();
-        $isStaff = $user && ($user->isAdmin() || $user->isAsisten());
+        $isStaff = $user && ($user->isAdmin() || $user->isAssistant());
         $initials = collect(explode(' ', trim($user->name ?? 'U')))
             ->filter()
             ->take(2)
@@ -155,7 +155,7 @@
 
                         <div x-show="open" x-collapse class="pl-4 pr-1 py-1">
                             <div class="border-l-2 border-slate-100 pl-3 space-y-1 text-xs">
-                                <a href="#" wire:navigate
+                                <a href="{{ route('jadwal.praktikum') }}" wire:navigate
                                     class="flex items-center gap-2.5 py-2 px-3 rounded-lg font-medium transition-all
                                     {{ request()->routeIs('jadwal.praktikum*')
                                         ? 'bg-blue-600 text-white shadow-sm shadow-blue-600/20'

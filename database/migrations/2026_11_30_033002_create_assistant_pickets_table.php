@@ -13,6 +13,7 @@ return new class extends Migration
     {
         Schema::create('assistant_pickets', function (Blueprint $table) {
             $table->id();
+            $table->enum('campus_loc', ['Kampus A', 'Kampus B'])->default('Kampus A');
             // Relasi ke users (otomatis membawa nama_asisten & npm)
             $table->foreignId('assistant_id')->constrained('users')->cascadeOnDelete();
             // Keterangan piket dimana
