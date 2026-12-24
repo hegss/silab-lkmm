@@ -164,7 +164,7 @@
                                         class="w-1.5 h-1.5 rounded-full {{ request()->routeIs('jadwal.praktikum*') ? 'bg-white' : 'bg-slate-300' }}"></span>
                                     <span>Jadwal & Klaim Praktikum</span>
                                 </a>
-                                <a href="#" wire:navigate
+                                <a href="{{ route('jadwal.absensi') }}" wire:navigate
                                     class="flex items-center gap-2.5 py-2 px-3 rounded-lg font-medium transition-all
                                     {{ request()->routeIs('jadwal.absensi*')
                                         ? 'bg-blue-600 text-white shadow-sm shadow-blue-600/20'
@@ -173,7 +173,16 @@
                                         class="w-1.5 h-1.5 rounded-full {{ request()->routeIs('jadwal.absensi*') ? 'bg-white' : 'bg-slate-300' }}"></span>
                                     <span>Absensi Aslab</span>
                                 </a>
-                                <a href="#" wire:navigate
+                                <a href="{{ route('jadwal.klaim-piket') }}" wire:navigate
+                                    class="flex items-center gap-2.5 py-2 px-3 rounded-lg font-medium transition-all
+                                    {{ request()->routeIs('jadwal.klaim-piket*')
+                                        ? 'bg-blue-600 text-white shadow-sm shadow-blue-600/20'
+                                        : 'text-slate-500 hover:bg-blue-50/60 hover:text-blue-700' }}">
+                                    <span
+                                        class="w-1.5 h-1.5 rounded-full {{ request()->routeIs('jadwal.klaim-piket*') ? 'bg-white' : 'bg-slate-300' }}"></span>
+                                    <span>Klaim Piket</span>
+                                </a>
+                                <a href="{{ route('jadwal.piket') }}" wire:navigate
                                     class="flex items-center gap-2.5 py-2 px-3 rounded-lg font-medium transition-all
                                     {{ request()->routeIs('jadwal.piket*')
                                         ? 'bg-blue-600 text-white shadow-sm shadow-blue-600/20'
@@ -361,21 +370,28 @@
                     </button>
                 </div>
                 <div class="grid grid-cols-1 gap-1.5 text-sm">
-                    <a href="#" wire:navigate @click="mobileSheet = null"
+                    <a href="{{ route('jadwal.praktikum') }}" wire:navigate @click="mobileSheet = null"
                         class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-medium transition
                         {{ request()->routeIs('jadwal.praktikum*') ? 'bg-blue-600 text-white shadow-sm' : 'text-slate-700 hover:bg-blue-50 hover:text-blue-700' }}">
                         <span
                             class="w-2 h-2 rounded-full {{ request()->routeIs('jadwal.praktikum*') ? 'bg-white' : 'bg-blue-500' }}"></span>
                         <span>Jadwal & Klaim Praktikum</span>
                     </a>
-                    <a href="#" wire:navigate @click="mobileSheet = null"
+                    <a href="{{ route('jadwal.absensi') }}" wire:navigate @click="mobileSheet = null"
                         class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-medium transition
                         {{ request()->routeIs('jadwal.absensi*') ? 'bg-blue-600 text-white shadow-sm' : 'text-slate-700 hover:bg-blue-50 hover:text-blue-700' }}">
                         <span
                             class="w-2 h-2 rounded-full {{ request()->routeIs('jadwal.absensi*') ? 'bg-white' : 'bg-blue-500' }}"></span>
                         <span>Absensi Aslab</span>
                     </a>
-                    <a href="#" wire:navigate @click="mobileSheet = null"
+                    <a href="{{ route('jadwal.klaim-piket') }}" wire:navigate @click="mobileSheet = null"
+                        class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-medium transition
+                        {{ request()->routeIs('jadwal.praktikum*') ? 'bg-blue-600 text-white shadow-sm' : 'text-slate-700 hover:bg-blue-50 hover:text-blue-700' }}">
+                        <span
+                            class="w-2 h-2 rounded-full {{ request()->routeIs('jadwal.praktikum*') ? 'bg-white' : 'bg-blue-500' }}"></span>
+                        <span>Klaim Piket</span>
+                    </a>
+                    <a href="{{ route('jadwal.piket') }}" wire:navigate @click="mobileSheet = null"
                         class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-medium transition
                         {{ request()->routeIs('jadwal.piket*') ? 'bg-blue-600 text-white shadow-sm' : 'text-slate-700 hover:bg-blue-50 hover:text-blue-700' }}">
                         <span

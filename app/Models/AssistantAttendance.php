@@ -6,6 +6,18 @@ use Illuminate\Database\Eloquent\Model;
 
 class AssistantAttendance extends Model
 {
+    public const LECTURER_STATUSES = [
+        'hadir' => 'Hadir',
+        'tidak_hadir' => 'Tidak Hadir',
+        'izin' => 'Izin',
+    ];
+
+    public const ASSISTANT_STATUSES = [
+        'hadir' => 'Hadir',
+        'izin' => 'Izin',
+        'digantikan' => 'Digantikan',
+    ];
+
     protected $fillable = [
         'assistant_schedule_id',
         'attendance_date',
@@ -23,5 +35,14 @@ class AssistantAttendance extends Model
     public function assistantSchedule()
     {
         return $this->belongsTo(AssistantSchedule::class);
+    }
+
+    public function getDayNameAttribute(): string
+    {
+        if (! $this->attendance_date) {
+            return '-';
+        }
+
+        return LabSchedule::DAYS[$this->attendance_date->dayOfWeekIso] ?? '-';
     }
 }

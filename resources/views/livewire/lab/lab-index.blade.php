@@ -182,7 +182,7 @@
                             <td class="py-3.5 px-4">
                                 <span
                                     class="inline-flex px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-mono font-semibold text-[11px]">
-                                    {{ $lab->campus_loc }}
+                                    Kampus {{ $lab->campus }}
                                 </span>
                             </td>
                             <td class="py-3.5 px-4">

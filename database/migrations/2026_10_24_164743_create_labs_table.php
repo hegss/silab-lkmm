@@ -14,8 +14,8 @@ return new class extends Migration
         Schema::create('labs', function (Blueprint $table) {
             $table->id();
             $table->string('code', 20)->unique();
-            $table->enum('campus_loc', ['Kampus A', 'Kampus B'])
-                ->default('Kampus A');
+            $table->enum('campus', ['A', 'B'])
+                ->default('A');
             $table->string('name');
             $table->string('room_location');
             $table->unsignedInteger('capacity')->default(40);

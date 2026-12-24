@@ -7,19 +7,19 @@ use Illuminate\Database\Eloquent\Model;
 class Lab extends Model
 {
     public const CAMPUSES = [
-        'Kampus A' => 'Kampus A (LKMM 1-6)',
-        'Kampus B' => 'Kampus B (LKMM 7-9)',
+        'A' => 'Kampus A (LKMM 1-6)',
+        'B' => 'Kampus B (LKMM 7-9)',
     ];
 
     // kuota piket per shift
     public const PICKET_QUOTA = [
-        'Kampus A' => 2,
-        'Kampus B' => 3,
+        'A' => 2,
+        'B' => 3,
     ];
 
     protected $fillable = [
         'code',
-        'campus_loc',
+        'campus',
         'name',
         'room_location',
         'capacity',

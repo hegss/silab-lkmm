@@ -51,7 +51,7 @@ class DatabaseSeeder extends Seeder
         // 2. Buat Ruangan Lab
         $lab1 = Lab::create([
             'code' => 'LKMM-1',
-            'campus_loc' => 'Kampus A',
+            'campus' => 'A',
             'name' => 'LKMM 1',
             'room_location' => 'Kampus A, Gedung Wisma, Lantai 2',
             'capacity' => 40,
@@ -61,7 +61,7 @@ class DatabaseSeeder extends Seeder
 
         $lab2 = Lab::create([
             'code' => 'LKMM-2',
-            'campus_loc' => 'Kampus A',
+            'campus' => 'A',
             'name' => 'LKMM 2',
             'room_location' => 'Kampus A, Gedung Wisma, Lantai 2',
             'capacity' => 40,
@@ -71,7 +71,7 @@ class DatabaseSeeder extends Seeder
 
         $lab3 = Lab::create([
             'code' => 'LKMM-3',
-            'campus_loc' => 'Kampus A',
+            'campus' => 'A',
             'name' => 'LKMM 3',
             'room_location' => 'Kampus A, Gedung A, Lantai 4',
             'capacity' => 40,
@@ -81,7 +81,7 @@ class DatabaseSeeder extends Seeder
 
         $lab4 = Lab::create([
             'code' => 'LKMM-4',
-            'campus_loc' => 'Kampus A',
+            'campus' => 'A',
             'name' => 'LKMM 4',
             'room_location' => 'Kampus A, Gedung Wisma, Lantai 1',
             'capacity' => 40,
@@ -91,7 +91,7 @@ class DatabaseSeeder extends Seeder
 
         $lab5 = Lab::create([
             'code' => 'LKMM-5',
-            'campus_loc' => 'Kampus A',
+            'campus' => 'A',
             'name' => 'LKMM 5',
             'room_location' => 'Kampus A, Gedung Wisma, Lantai 2',
             'capacity' => 40,
@@ -101,7 +101,7 @@ class DatabaseSeeder extends Seeder
 
         $lab6 = Lab::create([
             'code' => 'LKMM-6',
-            'campus_loc' => 'Kampus A',
+            'campus' => 'A',
             'name' => 'LKMM 6',
             'room_location' => 'Kampus A, Gedung Wisma, Lantai 1',
             'capacity' => 40,
@@ -111,7 +111,7 @@ class DatabaseSeeder extends Seeder
 
         $lab7 = Lab::create([
             'code' => 'LKMM-7',
-            'campus_loc' => 'Kampus B',
+            'campus' => 'B',
             'name' => 'LKMM 7',
             'room_location' => 'Kampus B, Gedung 4, R 4.1.5',
             'capacity' => 40,
@@ -121,7 +121,7 @@ class DatabaseSeeder extends Seeder
 
         $lab8 = Lab::create([
             'code' => 'LKMM-8',
-            'campus_loc' => 'Kampus B',
+            'campus' => 'B',
             'name' => 'LKMM 8',
             'room_location' => 'Kampus B, Gedung 7, R 7.5.2',
             'capacity' => 40,
@@ -131,7 +131,7 @@ class DatabaseSeeder extends Seeder
 
         $lab9 = Lab::create([
             'code' => 'LKMM-9',
-            'campus_loc' => 'Kampus B',
+            'campus' => 'B',
             'name' => 'LKMM 9',
             'room_location' => 'Kampus B, Gedung 7, R 7.5.6',
             'capacity' => 40,

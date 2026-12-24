@@ -34,7 +34,6 @@ class LabSchedule extends Model
         4 => 'Kamis',
         5 => 'Jumat',
         6 => 'Sabtu',
-        7 => 'Minggu',
     ];
 
     public function getDayNameAttribute(): string

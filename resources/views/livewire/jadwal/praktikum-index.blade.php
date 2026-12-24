@@ -137,7 +137,7 @@
                     class="w-full sm:w-40 py-2 rounded-xl border-slate-200 text-xs text-slate-700 focus:border-blue-600 focus:ring-blue-600">
                     <option value="">Semua Ruangan</option>
                     @foreach ($this->labs as $lab)
-                        <option value="{{ $lab->id }}">{{ $lab->code }} — {{ $lab->name }}</option>
+                        <option value="{{ $lab->id }}">{{ $lab->name }}</option>
                     @endforeach
                 </select>
 
@@ -342,7 +342,7 @@
 
         @if ($this->schedules->hasPages())
             <div class="p-4 border-t border-slate-100">
-                {{ $this->schedules->links() }}
+                {{ $this->schedules->links('vendor.livewire.compact-tailwind') }}
             </div>
         @endif
     </div>
